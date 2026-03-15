@@ -1,0 +1,48 @@
+{
+  "name": "@zakkster/lite-vfx",
+  "author": "Zahary Shinikchiev <shinikchiev@yahoo.com>",
+  "version": "1.0.3",
+  "description": "Recipe-based visual effects manager with deterministic spawning, OKLCH color, and zero-GC SoA engine.",
+  "type": "module",
+  "main": "VFXManager.js",
+  "types": "VFXManager.d.ts",
+  "exports": {
+    ".": {
+      "types": "./VFXManager.d.ts",
+      "import": "./VFXManager.js",
+      "default": "./VFXManager.js"
+    }
+  },
+  "files": [
+    "VFXManager.js",
+    "VFXManager.d.ts",
+    "README.md"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@zakkster/lite-soa-particle-engine": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@zakkster/lite-color": "^1.0.0",
+    "@zakkster/lite-lerp": "^1.0.0"
+  },
+  "homepage": "https://github.com/PeshoVurtoleta/-zakkster-lite-vfx#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeshoVurtoleta/-zakkster-lite-vfx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PeshoVurtoleta/-zakkster-lite-vfx/issues",
+    "email": "shinikchiev@yahoo.com"
+  },
+  "keywords": [
+    "vfx",
+    "particles",
+    "effects",
+    "recipe",
+    "deterministic",
+    "oklch",
+    "canvas",
+    "game"
+  ]
+}
