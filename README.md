@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/@zakkster/lite-vfx.svg?style=for-the-badge&color=latest)](https://www.npmjs.com/package/@zakkster/llite-vfx)
 [![npm bundle size](https://img.shields.io/bundlephobia/minzip/@zakkster/lite-vfx?style=for-the-badge)](https://bundlephobia.com/result?p=@zakkster/lite-vfx)
 [![npm downloads](https://img.shields.io/npm/dm/@zakkster/lite-vfx?style=for-the-badge&color=blue)](https://www.npmjs.com/package/@zakkster/lite-vfx)
-[![npm total downloads](https://img.shields.io/npm/dt/@zakkster/lite-ui?style=for-the-badge&color=blue)](https://www.npmjs.com/package/@zakkster/lite-ui)
+[![npm total downloads](https://img.shields.io/npm/dt/@zakkster/lite-vfx?style=for-the-badge&color=blue)](https://www.npmjs.com/package/@zakkster/lite-vfx)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Types-informational)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
