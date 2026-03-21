@@ -14,6 +14,9 @@ Recipe-based visual effects manager built on `@zakkster/lite-soa-particle-engine
 ## 🎬 Live Demo (VFX)
 http://codepen.io/Zahari-Shinikchiev/debug/xbEqLLZ
 
+## 🎬 Live Demo (VFX) 2
+https://cdpn.io/pen/debug/myrBbBM
+
 ## Feature Comparison
 
 | Feature | Lite VFX | pixi.js | GSAP | anime.js |
